@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Search and filter a product catalog instantly." />
+  <title>Live Query Filter System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="FilterLab home"><span class="brand-mark">F</span><span>Filter<span class="brand-light">Lab</span></span></a>
+    <span class="top-note"><span class="live-dot"></span> Live catalog demo</span>
+  </header>
+
+  <main class="page-shell">
+    <section class="hero">
+      <p class="eyebrow">DISCOVER THE CATALOG</p>
+      <h1>Find what you need.<br><span>Faster.</span></h1>
+      <p class="hero-copy">Search across the catalog, combine categories, and explore results without refreshing the page.</p>
+    </section>
+
+    <section class="search-panel" aria-label="Catalog search and filters">
+      <div class="search-area">
+        <label for="searchInput">Search catalog</label>
+        <div class="search-box">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search" placeholder="Try “wireless”, “Java”, or a brand..." autocomplete="off" />
+          <button id="clearSearch" class="clear-btn" type="button" aria-label="Clear search" hidden>×</button>
+        </div>
+        <p class="helper">Search by product, brand, category, or keyword. Requests are debounced.</p>
+      </div>
+      <div class="filter-area">
+        <div class="filter-heading">
+          <div><label>Categories</label><p class="helper">Select one or more</p></div>
+          <button id="resetFilters" class="text-btn" type="button">Reset filters</button>
+        </div>
+        <div id="categoryFilters" class="category-list" aria-live="polite">
+          <span class="muted">Loading categories…</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="results-section">
+      <div class="results-heading">
+        <div>
+          <p class="eyebrow">YOUR RESULTS</p>
+          <h2>Catalog <span id="resultCount" class="count-pill">—</span></h2>
+        </div>
+        <label class="limit-control" for="pageSize">Show
+          <select id="pageSize">
+            <option value="8">8</option><option value="12" selected>12</option><option value="24">24</option>
+          </select>
+          per page
+        </label>
+      </div>
+      <div id="activeFilters" class="active-filters"></div>
+      <div id="statusMessage" class="status-message" role="status" aria-live="polite">Loading catalog…</div>
+      <div id="resultsGrid" class="results-grid" aria-live="polite"></div>
+      <nav id="pagination" class="pagination" aria-label="Result pages"></nav>
+    </section>
+  </main>
+
+  <footer><span>FilterLab</span><span>Live Query Filter System · 250 sample records</span></footer>
+</body>
+</html>

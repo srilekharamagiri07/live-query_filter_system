@@ -1,0 +1,3502 @@
+[
+  {
+    "id": "CAT-001",
+    "name": "Essential Wireless Earbuds",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 336.5,
+    "rating": 4.2,
+    "stock": "Out of stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-002",
+    "name": "Essential Practical Java Guide",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "A practical pick for study, work, and home.",
+    "price": 474.0,
+    "rating": 4.9,
+    "stock": "Low stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-003",
+    "name": "Essential Desk Organizer",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 610.0,
+    "rating": 4.1,
+    "stock": "In stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-004",
+    "name": "Resistance Band Set",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "A versatile option that balances quality and value.",
+    "price": 747.5,
+    "rating": 4.8,
+    "stock": "Out of stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-005",
+    "name": "Compact Everyday Backpack",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 885.0,
+    "rating": 4.0,
+    "stock": "Low stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-006",
+    "name": "Compact RGB Gaming Mouse",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 1021.0,
+    "rating": 4.7,
+    "stock": "In stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-007",
+    "name": "Premium Hardcover Notebook",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "A practical pick for study, work, and home.",
+    "price": 1158.5,
+    "rating": 3.9,
+    "stock": "Out of stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-008",
+    "name": "Insulated Lunch Box",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 1296.0,
+    "rating": 4.6,
+    "stock": "Low stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-009",
+    "name": "Premium Portable Speaker",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "A versatile option that balances quality and value.",
+    "price": 1432.0,
+    "rating": 3.8,
+    "stock": "In stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-010",
+    "name": "Everyday Design Thinking Handbook",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 1569.5,
+    "rating": 4.5,
+    "stock": "Out of stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-011",
+    "name": "Everyday Minimal Wall Clock",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 1707.0,
+    "rating": 3.7,
+    "stock": "Low stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-012",
+    "name": "Yoga Mat",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "A practical pick for study, work, and home.",
+    "price": 1843.0,
+    "rating": 4.4,
+    "stock": "In stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-013",
+    "name": "Pro Cotton T-Shirt",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 1980.5,
+    "rating": 3.6,
+    "stock": "Out of stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-014",
+    "name": "Pro Controller Stand",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "A versatile option that balances quality and value.",
+    "price": 2118.0,
+    "rating": 4.3,
+    "stock": "Low stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-015",
+    "name": "Pro Gel Pen Set",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 2254.0,
+    "rating": 3.5,
+    "stock": "In stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-016",
+    "name": "Digital Kitchen Scale",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 2391.5,
+    "rating": 4.2,
+    "stock": "Out of stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-017",
+    "name": "Lightweight USB-C Hub",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "A practical pick for study, work, and home.",
+    "price": 2529.0,
+    "rating": 4.9,
+    "stock": "Low stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-018",
+    "name": "Lightweight The Data Structures Workbook",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 2665.0,
+    "rating": 4.1,
+    "stock": "In stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-019",
+    "name": "Smart Storage Basket",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "A versatile option that balances quality and value.",
+    "price": 2802.5,
+    "rating": 4.8,
+    "stock": "Out of stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-020",
+    "name": "Stainless Steel Bottle",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 2940.0,
+    "rating": 4.0,
+    "stock": "Low stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-021",
+    "name": "Smart Classic Hoodie",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 3076.0,
+    "rating": 4.7,
+    "stock": "In stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-022",
+    "name": "Classic Gaming Headset",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "A practical pick for study, work, and home.",
+    "price": 3213.5,
+    "rating": 3.9,
+    "stock": "Out of stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-023",
+    "name": "Classic Sticky Note Pack",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 3351.0,
+    "rating": 4.6,
+    "stock": "Low stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-024",
+    "name": "Glass Storage Set",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "A versatile option that balances quality and value.",
+    "price": 3487.0,
+    "rating": 3.8,
+    "stock": "In stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-025",
+    "name": "Eco Smart LED Lamp",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 3624.5,
+    "rating": 4.5,
+    "stock": "Out of stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-026",
+    "name": "Eco Modern Web Development",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 3762.0,
+    "rating": 3.7,
+    "stock": "Low stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-027",
+    "name": "Eco Ergonomic Chair Cushion",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "A practical pick for study, work, and home.",
+    "price": 3898.0,
+    "rating": 4.4,
+    "stock": "In stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-028",
+    "name": "Skipping Rope",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 4035.5,
+    "rating": 3.6,
+    "stock": "Out of stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-029",
+    "name": "Studio Canvas Sneakers",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "A versatile option that balances quality and value.",
+    "price": 4173.0,
+    "rating": 4.3,
+    "stock": "Low stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-030",
+    "name": "Studio Mouse Pad XL",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 4309.0,
+    "rating": 3.5,
+    "stock": "In stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-031",
+    "name": "Essential A4 Sketch Pad",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 4446.5,
+    "rating": 4.2,
+    "stock": "Out of stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-032",
+    "name": "Chef Knife",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "A practical pick for study, work, and home.",
+    "price": 4584.0,
+    "rating": 4.9,
+    "stock": "Low stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-033",
+    "name": "Essential Mechanical Keyboard",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 4720.0,
+    "rating": 4.1,
+    "stock": "In stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-034",
+    "name": "Compact Creative Problem Solving",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "A versatile option that balances quality and value.",
+    "price": 4857.5,
+    "rating": 4.8,
+    "stock": "Out of stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-035",
+    "name": "Compact Indoor Plant Pot",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 4995.0,
+    "rating": 4.0,
+    "stock": "Low stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-036",
+    "name": "Adjustable Dumbbell",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 5131.0,
+    "rating": 4.7,
+    "stock": "In stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-037",
+    "name": "Premium Travel Cap",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "A practical pick for study, work, and home.",
+    "price": 5268.5,
+    "rating": 3.9,
+    "stock": "Out of stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-038",
+    "name": "Premium USB Game Controller",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 5406.0,
+    "rating": 4.6,
+    "stock": "Low stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-039",
+    "name": "Premium Planner 2027",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "A versatile option that balances quality and value.",
+    "price": 5542.0,
+    "rating": 3.8,
+    "stock": "In stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-040",
+    "name": "Reusable Food Wrap",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 5679.5,
+    "rating": 4.5,
+    "stock": "Out of stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-041",
+    "name": "Everyday Power Bank",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 5817.0,
+    "rating": 3.7,
+    "stock": "Low stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-042",
+    "name": "Everyday The Science of Habits",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "A practical pick for study, work, and home.",
+    "price": 5953.0,
+    "rating": 4.4,
+    "stock": "In stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-043",
+    "name": "Pro LED Desk Light",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 6090.5,
+    "rating": 3.6,
+    "stock": "Out of stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-044",
+    "name": "Running Belt",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "A versatile option that balances quality and value.",
+    "price": 6228.0,
+    "rating": 4.3,
+    "stock": "Low stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-045",
+    "name": "Pro Slim Wallet",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 6364.0,
+    "rating": 3.5,
+    "stock": "In stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-046",
+    "name": "Lightweight Desk Mic",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 6501.5,
+    "rating": 4.2,
+    "stock": "Out of stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-047",
+    "name": "Lightweight Desk Pen Holder",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "A practical pick for study, work, and home.",
+    "price": 6639.0,
+    "rating": 4.9,
+    "stock": "Low stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-048",
+    "name": "Pour Over Kettle",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 6775.0,
+    "rating": 4.1,
+    "stock": "In stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-049",
+    "name": "Smart Webcam",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "A versatile option that balances quality and value.",
+    "price": 6912.5,
+    "rating": 4.8,
+    "stock": "Out of stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-050",
+    "name": "Smart Practical Java Guide",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 7050.0,
+    "rating": 4.0,
+    "stock": "Low stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-051",
+    "name": "Smart Desk Organizer",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 7186.0,
+    "rating": 4.7,
+    "stock": "In stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-052",
+    "name": "Resistance Band Set",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "A practical pick for study, work, and home.",
+    "price": 7323.5,
+    "rating": 3.9,
+    "stock": "Out of stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-053",
+    "name": "Classic Everyday Backpack",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 7461.0,
+    "rating": 4.6,
+    "stock": "Low stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-054",
+    "name": "Classic RGB Gaming Mouse",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "A versatile option that balances quality and value.",
+    "price": 7597.0,
+    "rating": 3.8,
+    "stock": "In stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-055",
+    "name": "Eco Hardcover Notebook",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 7734.5,
+    "rating": 4.5,
+    "stock": "Out of stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-056",
+    "name": "Insulated Lunch Box",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 7872.0,
+    "rating": 3.7,
+    "stock": "Low stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-057",
+    "name": "Eco Bluetooth Mouse",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "A practical pick for study, work, and home.",
+    "price": 208.0,
+    "rating": 4.4,
+    "stock": "In stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-058",
+    "name": "Studio Design Thinking Handbook",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 345.5,
+    "rating": 3.6,
+    "stock": "Out of stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-059",
+    "name": "Studio Minimal Wall Clock",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "A versatile option that balances quality and value.",
+    "price": 483.0,
+    "rating": 4.3,
+    "stock": "Low stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-060",
+    "name": "Yoga Mat",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 619.0,
+    "rating": 3.5,
+    "stock": "In stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-061",
+    "name": "Essential Cotton T-Shirt",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 756.5,
+    "rating": 4.2,
+    "stock": "Out of stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-062",
+    "name": "Essential Controller Stand",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "A practical pick for study, work, and home.",
+    "price": 894.0,
+    "rating": 4.9,
+    "stock": "Low stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-063",
+    "name": "Essential Gel Pen Set",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 1030.0,
+    "rating": 4.1,
+    "stock": "In stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-064",
+    "name": "Digital Kitchen Scale",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "A versatile option that balances quality and value.",
+    "price": 1167.5,
+    "rating": 4.8,
+    "stock": "Out of stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-065",
+    "name": "Compact Wireless Earbuds",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 1305.0,
+    "rating": 4.0,
+    "stock": "Low stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-066",
+    "name": "Compact The Data Structures Workbook",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 1441.0,
+    "rating": 4.7,
+    "stock": "In stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-067",
+    "name": "Premium Storage Basket",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "A practical pick for study, work, and home.",
+    "price": 1578.5,
+    "rating": 3.9,
+    "stock": "Out of stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-068",
+    "name": "Stainless Steel Bottle",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 1716.0,
+    "rating": 4.6,
+    "stock": "Low stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-069",
+    "name": "Premium Classic Hoodie",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "A versatile option that balances quality and value.",
+    "price": 1852.0,
+    "rating": 3.8,
+    "stock": "In stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-070",
+    "name": "Everyday Gaming Headset",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 1989.5,
+    "rating": 4.5,
+    "stock": "Out of stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-071",
+    "name": "Everyday Sticky Note Pack",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 2127.0,
+    "rating": 3.7,
+    "stock": "Low stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-072",
+    "name": "Glass Storage Set",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "A practical pick for study, work, and home.",
+    "price": 2263.0,
+    "rating": 4.4,
+    "stock": "In stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-073",
+    "name": "Pro Portable Speaker",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 2400.5,
+    "rating": 3.6,
+    "stock": "Out of stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-074",
+    "name": "Pro Modern Web Development",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "A versatile option that balances quality and value.",
+    "price": 2538.0,
+    "rating": 4.3,
+    "stock": "Low stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-075",
+    "name": "Pro Ergonomic Chair Cushion",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 2674.0,
+    "rating": 3.5,
+    "stock": "In stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-076",
+    "name": "Skipping Rope",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 2811.5,
+    "rating": 4.2,
+    "stock": "Out of stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-077",
+    "name": "Lightweight Canvas Sneakers",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "A practical pick for study, work, and home.",
+    "price": 2949.0,
+    "rating": 4.9,
+    "stock": "Low stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-078",
+    "name": "Lightweight Mouse Pad XL",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 3085.0,
+    "rating": 4.1,
+    "stock": "In stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-079",
+    "name": "Smart A4 Sketch Pad",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "A versatile option that balances quality and value.",
+    "price": 3222.5,
+    "rating": 4.8,
+    "stock": "Out of stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-080",
+    "name": "Chef Knife",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 3360.0,
+    "rating": 4.0,
+    "stock": "Low stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-081",
+    "name": "Smart USB-C Hub",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 3496.0,
+    "rating": 4.7,
+    "stock": "In stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-082",
+    "name": "Classic Creative Problem Solving",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "A practical pick for study, work, and home.",
+    "price": 3633.5,
+    "rating": 3.9,
+    "stock": "Out of stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-083",
+    "name": "Classic Indoor Plant Pot",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 3771.0,
+    "rating": 4.6,
+    "stock": "Low stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-084",
+    "name": "Adjustable Dumbbell",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "A versatile option that balances quality and value.",
+    "price": 3907.0,
+    "rating": 3.8,
+    "stock": "In stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-085",
+    "name": "Eco Travel Cap",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 4044.5,
+    "rating": 4.5,
+    "stock": "Out of stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-086",
+    "name": "Eco USB Game Controller",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 4182.0,
+    "rating": 3.7,
+    "stock": "Low stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-087",
+    "name": "Eco Planner 2027",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "A practical pick for study, work, and home.",
+    "price": 4318.0,
+    "rating": 4.4,
+    "stock": "In stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-088",
+    "name": "Reusable Food Wrap",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 4455.5,
+    "rating": 3.6,
+    "stock": "Out of stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-089",
+    "name": "Studio Smart LED Lamp",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "A versatile option that balances quality and value.",
+    "price": 4593.0,
+    "rating": 4.3,
+    "stock": "Low stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-090",
+    "name": "Studio The Science of Habits",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 4729.0,
+    "rating": 3.5,
+    "stock": "In stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-091",
+    "name": "Essential LED Desk Light",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 4866.5,
+    "rating": 4.2,
+    "stock": "Out of stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-092",
+    "name": "Running Belt",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "A practical pick for study, work, and home.",
+    "price": 5004.0,
+    "rating": 4.9,
+    "stock": "Low stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-093",
+    "name": "Essential Slim Wallet",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 5140.0,
+    "rating": 4.1,
+    "stock": "In stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-094",
+    "name": "Compact Desk Mic",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "A versatile option that balances quality and value.",
+    "price": 5277.5,
+    "rating": 4.8,
+    "stock": "Out of stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-095",
+    "name": "Compact Desk Pen Holder",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 5415.0,
+    "rating": 4.0,
+    "stock": "Low stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-096",
+    "name": "Pour Over Kettle",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 5551.0,
+    "rating": 4.7,
+    "stock": "In stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-097",
+    "name": "Premium Mechanical Keyboard",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "A practical pick for study, work, and home.",
+    "price": 5688.5,
+    "rating": 3.9,
+    "stock": "Out of stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-098",
+    "name": "Premium Practical Java Guide",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 5826.0,
+    "rating": 4.6,
+    "stock": "Low stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-099",
+    "name": "Premium Desk Organizer",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "A versatile option that balances quality and value.",
+    "price": 5962.0,
+    "rating": 3.8,
+    "stock": "In stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-100",
+    "name": "Resistance Band Set",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 6099.5,
+    "rating": 4.5,
+    "stock": "Out of stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-101",
+    "name": "Everyday Everyday Backpack",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 6237.0,
+    "rating": 3.7,
+    "stock": "Low stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-102",
+    "name": "Everyday RGB Gaming Mouse",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "A practical pick for study, work, and home.",
+    "price": 6373.0,
+    "rating": 4.4,
+    "stock": "In stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-103",
+    "name": "Pro Hardcover Notebook",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 6510.5,
+    "rating": 3.6,
+    "stock": "Out of stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-104",
+    "name": "Insulated Lunch Box",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "A versatile option that balances quality and value.",
+    "price": 6648.0,
+    "rating": 4.3,
+    "stock": "Low stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-105",
+    "name": "Pro Power Bank",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 6784.0,
+    "rating": 3.5,
+    "stock": "In stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-106",
+    "name": "Lightweight Design Thinking Handbook",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 6921.5,
+    "rating": 4.2,
+    "stock": "Out of stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-107",
+    "name": "Lightweight Minimal Wall Clock",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "A practical pick for study, work, and home.",
+    "price": 7059.0,
+    "rating": 4.9,
+    "stock": "Low stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-108",
+    "name": "Yoga Mat",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 7195.0,
+    "rating": 4.1,
+    "stock": "In stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-109",
+    "name": "Smart Cotton T-Shirt",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "A versatile option that balances quality and value.",
+    "price": 7332.5,
+    "rating": 4.8,
+    "stock": "Out of stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-110",
+    "name": "Smart Controller Stand",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 7470.0,
+    "rating": 4.0,
+    "stock": "Low stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-111",
+    "name": "Smart Gel Pen Set",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 7606.0,
+    "rating": 4.7,
+    "stock": "In stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-112",
+    "name": "Digital Kitchen Scale",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "A practical pick for study, work, and home.",
+    "price": 7743.5,
+    "rating": 3.9,
+    "stock": "Out of stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-113",
+    "name": "Classic Webcam",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 7881.0,
+    "rating": 4.6,
+    "stock": "Low stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-114",
+    "name": "Classic The Data Structures Workbook",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "A versatile option that balances quality and value.",
+    "price": 217.0,
+    "rating": 3.8,
+    "stock": "In stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-115",
+    "name": "Eco Storage Basket",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 354.5,
+    "rating": 4.5,
+    "stock": "Out of stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-116",
+    "name": "Stainless Steel Bottle",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 492.0,
+    "rating": 3.7,
+    "stock": "Low stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-117",
+    "name": "Eco Classic Hoodie",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "A practical pick for study, work, and home.",
+    "price": 628.0,
+    "rating": 4.4,
+    "stock": "In stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-118",
+    "name": "Studio Gaming Headset",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 765.5,
+    "rating": 3.6,
+    "stock": "Out of stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-119",
+    "name": "Studio Sticky Note Pack",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "A versatile option that balances quality and value.",
+    "price": 903.0,
+    "rating": 4.3,
+    "stock": "Low stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-120",
+    "name": "Glass Storage Set",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 1039.0,
+    "rating": 3.5,
+    "stock": "In stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-121",
+    "name": "Essential Bluetooth Mouse",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 1176.5,
+    "rating": 4.2,
+    "stock": "Out of stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-122",
+    "name": "Essential Modern Web Development",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "A practical pick for study, work, and home.",
+    "price": 1314.0,
+    "rating": 4.9,
+    "stock": "Low stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-123",
+    "name": "Essential Ergonomic Chair Cushion",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 1450.0,
+    "rating": 4.1,
+    "stock": "In stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-124",
+    "name": "Skipping Rope",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "A versatile option that balances quality and value.",
+    "price": 1587.5,
+    "rating": 4.8,
+    "stock": "Out of stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-125",
+    "name": "Compact Canvas Sneakers",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 1725.0,
+    "rating": 4.0,
+    "stock": "Low stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-126",
+    "name": "Compact Mouse Pad XL",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 1861.0,
+    "rating": 4.7,
+    "stock": "In stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-127",
+    "name": "Premium A4 Sketch Pad",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "A practical pick for study, work, and home.",
+    "price": 1998.5,
+    "rating": 3.9,
+    "stock": "Out of stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-128",
+    "name": "Chef Knife",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 2136.0,
+    "rating": 4.6,
+    "stock": "Low stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-129",
+    "name": "Premium Wireless Earbuds",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "A versatile option that balances quality and value.",
+    "price": 2272.0,
+    "rating": 3.8,
+    "stock": "In stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-130",
+    "name": "Everyday Creative Problem Solving",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 2409.5,
+    "rating": 4.5,
+    "stock": "Out of stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-131",
+    "name": "Everyday Indoor Plant Pot",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 2547.0,
+    "rating": 3.7,
+    "stock": "Low stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-132",
+    "name": "Adjustable Dumbbell",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "A practical pick for study, work, and home.",
+    "price": 2683.0,
+    "rating": 4.4,
+    "stock": "In stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-133",
+    "name": "Pro Travel Cap",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 2820.5,
+    "rating": 3.6,
+    "stock": "Out of stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-134",
+    "name": "Pro USB Game Controller",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "A versatile option that balances quality and value.",
+    "price": 2958.0,
+    "rating": 4.3,
+    "stock": "Low stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-135",
+    "name": "Pro Planner 2027",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 3094.0,
+    "rating": 3.5,
+    "stock": "In stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-136",
+    "name": "Reusable Food Wrap",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 3231.5,
+    "rating": 4.2,
+    "stock": "Out of stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-137",
+    "name": "Lightweight Portable Speaker",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "A practical pick for study, work, and home.",
+    "price": 3369.0,
+    "rating": 4.9,
+    "stock": "Low stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-138",
+    "name": "Lightweight The Science of Habits",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 3505.0,
+    "rating": 4.1,
+    "stock": "In stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-139",
+    "name": "Smart LED Desk Light",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "A versatile option that balances quality and value.",
+    "price": 3642.5,
+    "rating": 4.8,
+    "stock": "Out of stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-140",
+    "name": "Running Belt",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 3780.0,
+    "rating": 4.0,
+    "stock": "Low stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-141",
+    "name": "Smart Slim Wallet",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 3916.0,
+    "rating": 4.7,
+    "stock": "In stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-142",
+    "name": "Classic Desk Mic",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "A practical pick for study, work, and home.",
+    "price": 4053.5,
+    "rating": 3.9,
+    "stock": "Out of stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-143",
+    "name": "Classic Desk Pen Holder",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 4191.0,
+    "rating": 4.6,
+    "stock": "Low stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-144",
+    "name": "Pour Over Kettle",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "A versatile option that balances quality and value.",
+    "price": 4327.0,
+    "rating": 3.8,
+    "stock": "In stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-145",
+    "name": "Eco USB-C Hub",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 4464.5,
+    "rating": 4.5,
+    "stock": "Out of stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-146",
+    "name": "Eco Practical Java Guide",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 4602.0,
+    "rating": 3.7,
+    "stock": "Low stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-147",
+    "name": "Eco Desk Organizer",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "A practical pick for study, work, and home.",
+    "price": 4738.0,
+    "rating": 4.4,
+    "stock": "In stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-148",
+    "name": "Resistance Band Set",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 4875.5,
+    "rating": 3.6,
+    "stock": "Out of stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-149",
+    "name": "Studio Everyday Backpack",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "A versatile option that balances quality and value.",
+    "price": 5013.0,
+    "rating": 4.3,
+    "stock": "Low stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-150",
+    "name": "Studio RGB Gaming Mouse",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 5149.0,
+    "rating": 3.5,
+    "stock": "In stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-151",
+    "name": "Essential Hardcover Notebook",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 5286.5,
+    "rating": 4.2,
+    "stock": "Out of stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-152",
+    "name": "Insulated Lunch Box",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "A practical pick for study, work, and home.",
+    "price": 5424.0,
+    "rating": 4.9,
+    "stock": "Low stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-153",
+    "name": "Essential Smart LED Lamp",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 5560.0,
+    "rating": 4.1,
+    "stock": "In stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-154",
+    "name": "Compact Design Thinking Handbook",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "A versatile option that balances quality and value.",
+    "price": 5697.5,
+    "rating": 4.8,
+    "stock": "Out of stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-155",
+    "name": "Compact Minimal Wall Clock",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 5835.0,
+    "rating": 4.0,
+    "stock": "Low stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-156",
+    "name": "Yoga Mat",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 5971.0,
+    "rating": 4.7,
+    "stock": "In stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-157",
+    "name": "Premium Cotton T-Shirt",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "A practical pick for study, work, and home.",
+    "price": 6108.5,
+    "rating": 3.9,
+    "stock": "Out of stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-158",
+    "name": "Premium Controller Stand",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 6246.0,
+    "rating": 4.6,
+    "stock": "Low stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-159",
+    "name": "Premium Gel Pen Set",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "A versatile option that balances quality and value.",
+    "price": 6382.0,
+    "rating": 3.8,
+    "stock": "In stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-160",
+    "name": "Digital Kitchen Scale",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 6519.5,
+    "rating": 4.5,
+    "stock": "Out of stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-161",
+    "name": "Everyday Mechanical Keyboard",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 6657.0,
+    "rating": 3.7,
+    "stock": "Low stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-162",
+    "name": "Everyday The Data Structures Workbook",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "A practical pick for study, work, and home.",
+    "price": 6793.0,
+    "rating": 4.4,
+    "stock": "In stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-163",
+    "name": "Pro Storage Basket",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 6930.5,
+    "rating": 3.6,
+    "stock": "Out of stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-164",
+    "name": "Stainless Steel Bottle",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "A versatile option that balances quality and value.",
+    "price": 7068.0,
+    "rating": 4.3,
+    "stock": "Low stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-165",
+    "name": "Pro Classic Hoodie",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 7204.0,
+    "rating": 3.5,
+    "stock": "In stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-166",
+    "name": "Lightweight Gaming Headset",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 7341.5,
+    "rating": 4.2,
+    "stock": "Out of stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-167",
+    "name": "Lightweight Sticky Note Pack",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "A practical pick for study, work, and home.",
+    "price": 7479.0,
+    "rating": 4.9,
+    "stock": "Low stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-168",
+    "name": "Glass Storage Set",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 7615.0,
+    "rating": 4.1,
+    "stock": "In stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-169",
+    "name": "Smart Power Bank",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "A versatile option that balances quality and value.",
+    "price": 7752.5,
+    "rating": 4.8,
+    "stock": "Out of stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-170",
+    "name": "Smart Modern Web Development",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 7890.0,
+    "rating": 4.0,
+    "stock": "Low stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-171",
+    "name": "Smart Ergonomic Chair Cushion",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 226.0,
+    "rating": 4.7,
+    "stock": "In stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-172",
+    "name": "Skipping Rope",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "A practical pick for study, work, and home.",
+    "price": 363.5,
+    "rating": 3.9,
+    "stock": "Out of stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-173",
+    "name": "Classic Canvas Sneakers",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 501.0,
+    "rating": 4.6,
+    "stock": "Low stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-174",
+    "name": "Classic Mouse Pad XL",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "A versatile option that balances quality and value.",
+    "price": 637.0,
+    "rating": 3.8,
+    "stock": "In stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-175",
+    "name": "Eco A4 Sketch Pad",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 774.5,
+    "rating": 4.5,
+    "stock": "Out of stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-176",
+    "name": "Chef Knife",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 912.0,
+    "rating": 3.7,
+    "stock": "Low stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-177",
+    "name": "Eco Webcam",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "A practical pick for study, work, and home.",
+    "price": 1048.0,
+    "rating": 4.4,
+    "stock": "In stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-178",
+    "name": "Studio Creative Problem Solving",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 1185.5,
+    "rating": 3.6,
+    "stock": "Out of stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-179",
+    "name": "Studio Indoor Plant Pot",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "A versatile option that balances quality and value.",
+    "price": 1323.0,
+    "rating": 4.3,
+    "stock": "Low stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-180",
+    "name": "Adjustable Dumbbell",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 1459.0,
+    "rating": 3.5,
+    "stock": "In stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-181",
+    "name": "Essential Travel Cap",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 1596.5,
+    "rating": 4.2,
+    "stock": "Out of stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-182",
+    "name": "Essential USB Game Controller",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "A practical pick for study, work, and home.",
+    "price": 1734.0,
+    "rating": 4.9,
+    "stock": "Low stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-183",
+    "name": "Essential Planner 2027",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 1870.0,
+    "rating": 4.1,
+    "stock": "In stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-184",
+    "name": "Reusable Food Wrap",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "A versatile option that balances quality and value.",
+    "price": 2007.5,
+    "rating": 4.8,
+    "stock": "Out of stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-185",
+    "name": "Compact Bluetooth Mouse",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 2145.0,
+    "rating": 4.0,
+    "stock": "Low stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-186",
+    "name": "Compact The Science of Habits",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 2281.0,
+    "rating": 4.7,
+    "stock": "In stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-187",
+    "name": "Premium LED Desk Light",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "A practical pick for study, work, and home.",
+    "price": 2418.5,
+    "rating": 3.9,
+    "stock": "Out of stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-188",
+    "name": "Running Belt",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 2556.0,
+    "rating": 4.6,
+    "stock": "Low stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-189",
+    "name": "Premium Slim Wallet",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "A versatile option that balances quality and value.",
+    "price": 2692.0,
+    "rating": 3.8,
+    "stock": "In stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-190",
+    "name": "Everyday Desk Mic",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 2829.5,
+    "rating": 4.5,
+    "stock": "Out of stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-191",
+    "name": "Everyday Desk Pen Holder",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 2967.0,
+    "rating": 3.7,
+    "stock": "Low stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-192",
+    "name": "Pour Over Kettle",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "A practical pick for study, work, and home.",
+    "price": 3103.0,
+    "rating": 4.4,
+    "stock": "In stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-193",
+    "name": "Pro Wireless Earbuds",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 3240.5,
+    "rating": 3.6,
+    "stock": "Out of stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-194",
+    "name": "Pro Practical Java Guide",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "A versatile option that balances quality and value.",
+    "price": 3378.0,
+    "rating": 4.3,
+    "stock": "Low stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-195",
+    "name": "Pro Desk Organizer",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 3514.0,
+    "rating": 3.5,
+    "stock": "In stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-196",
+    "name": "Resistance Band Set",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 3651.5,
+    "rating": 4.2,
+    "stock": "Out of stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-197",
+    "name": "Lightweight Everyday Backpack",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "A practical pick for study, work, and home.",
+    "price": 3789.0,
+    "rating": 4.9,
+    "stock": "Low stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-198",
+    "name": "Lightweight RGB Gaming Mouse",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 3925.0,
+    "rating": 4.1,
+    "stock": "In stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-199",
+    "name": "Smart Hardcover Notebook",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "A versatile option that balances quality and value.",
+    "price": 4062.5,
+    "rating": 4.8,
+    "stock": "Out of stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-200",
+    "name": "Insulated Lunch Box",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 4200.0,
+    "rating": 4.0,
+    "stock": "Low stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-201",
+    "name": "Smart Portable Speaker",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 4336.0,
+    "rating": 4.7,
+    "stock": "In stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-202",
+    "name": "Classic Design Thinking Handbook",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "A practical pick for study, work, and home.",
+    "price": 4473.5,
+    "rating": 3.9,
+    "stock": "Out of stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-203",
+    "name": "Classic Minimal Wall Clock",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 4611.0,
+    "rating": 4.6,
+    "stock": "Low stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-204",
+    "name": "Yoga Mat",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "A versatile option that balances quality and value.",
+    "price": 4747.0,
+    "rating": 3.8,
+    "stock": "In stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-205",
+    "name": "Eco Cotton T-Shirt",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 4884.5,
+    "rating": 4.5,
+    "stock": "Out of stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-206",
+    "name": "Eco Controller Stand",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 5022.0,
+    "rating": 3.7,
+    "stock": "Low stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-207",
+    "name": "Eco Gel Pen Set",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "A practical pick for study, work, and home.",
+    "price": 5158.0,
+    "rating": 4.4,
+    "stock": "In stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-208",
+    "name": "Digital Kitchen Scale",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 5295.5,
+    "rating": 3.6,
+    "stock": "Out of stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-209",
+    "name": "Studio USB-C Hub",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "A versatile option that balances quality and value.",
+    "price": 5433.0,
+    "rating": 4.3,
+    "stock": "Low stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-210",
+    "name": "Studio The Data Structures Workbook",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 5569.0,
+    "rating": 3.5,
+    "stock": "In stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-211",
+    "name": "Essential Storage Basket",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 5706.5,
+    "rating": 4.2,
+    "stock": "Out of stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-212",
+    "name": "Stainless Steel Bottle",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "A practical pick for study, work, and home.",
+    "price": 5844.0,
+    "rating": 4.9,
+    "stock": "Low stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-213",
+    "name": "Essential Classic Hoodie",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 5980.0,
+    "rating": 4.1,
+    "stock": "In stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-214",
+    "name": "Compact Gaming Headset",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "A versatile option that balances quality and value.",
+    "price": 6117.5,
+    "rating": 4.8,
+    "stock": "Out of stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-215",
+    "name": "Compact Sticky Note Pack",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 6255.0,
+    "rating": 4.0,
+    "stock": "Low stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-216",
+    "name": "Glass Storage Set",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 6391.0,
+    "rating": 4.7,
+    "stock": "In stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-217",
+    "name": "Premium Smart LED Lamp",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "A practical pick for study, work, and home.",
+    "price": 6528.5,
+    "rating": 3.9,
+    "stock": "Out of stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-218",
+    "name": "Premium Modern Web Development",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 6666.0,
+    "rating": 4.6,
+    "stock": "Low stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-219",
+    "name": "Premium Ergonomic Chair Cushion",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "A versatile option that balances quality and value.",
+    "price": 6802.0,
+    "rating": 3.8,
+    "stock": "In stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-220",
+    "name": "Skipping Rope",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 6939.5,
+    "rating": 4.5,
+    "stock": "Out of stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-221",
+    "name": "Everyday Canvas Sneakers",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 7077.0,
+    "rating": 3.7,
+    "stock": "Low stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-222",
+    "name": "Everyday Mouse Pad XL",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "A practical pick for study, work, and home.",
+    "price": 7213.0,
+    "rating": 4.4,
+    "stock": "In stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-223",
+    "name": "Pro A4 Sketch Pad",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 7350.5,
+    "rating": 3.6,
+    "stock": "Out of stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-224",
+    "name": "Chef Knife",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "A versatile option that balances quality and value.",
+    "price": 7488.0,
+    "rating": 4.3,
+    "stock": "Low stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-225",
+    "name": "Pro Mechanical Keyboard",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 7624.0,
+    "rating": 3.5,
+    "stock": "In stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-226",
+    "name": "Lightweight Creative Problem Solving",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 7761.5,
+    "rating": 4.2,
+    "stock": "Out of stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-227",
+    "name": "Lightweight Indoor Plant Pot",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "A practical pick for study, work, and home.",
+    "price": 7899.0,
+    "rating": 4.9,
+    "stock": "Low stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-228",
+    "name": "Adjustable Dumbbell",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 235.0,
+    "rating": 4.1,
+    "stock": "In stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-229",
+    "name": "Smart Travel Cap",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "A versatile option that balances quality and value.",
+    "price": 372.5,
+    "rating": 4.8,
+    "stock": "Out of stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-230",
+    "name": "Smart USB Game Controller",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 510.0,
+    "rating": 4.0,
+    "stock": "Low stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-231",
+    "name": "Smart Planner 2027",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 646.0,
+    "rating": 4.7,
+    "stock": "In stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-232",
+    "name": "Reusable Food Wrap",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "A practical pick for study, work, and home.",
+    "price": 783.5,
+    "rating": 3.9,
+    "stock": "Out of stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-233",
+    "name": "Classic Power Bank",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 921.0,
+    "rating": 4.6,
+    "stock": "Low stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-234",
+    "name": "Classic The Science of Habits",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "A versatile option that balances quality and value.",
+    "price": 1057.0,
+    "rating": 3.8,
+    "stock": "In stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-235",
+    "name": "Eco LED Desk Light",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 1194.5,
+    "rating": 4.5,
+    "stock": "Out of stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-236",
+    "name": "Running Belt",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 1332.0,
+    "rating": 3.7,
+    "stock": "Low stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-237",
+    "name": "Eco Slim Wallet",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "A practical pick for study, work, and home.",
+    "price": 1468.0,
+    "rating": 4.4,
+    "stock": "In stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-238",
+    "name": "Studio Desk Mic",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 1605.5,
+    "rating": 3.6,
+    "stock": "Out of stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-239",
+    "name": "Studio Desk Pen Holder",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "A versatile option that balances quality and value.",
+    "price": 1743.0,
+    "rating": 4.3,
+    "stock": "Low stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-240",
+    "name": "Pour Over Kettle",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 1879.0,
+    "rating": 3.5,
+    "stock": "In stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-241",
+    "name": "Essential Webcam",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 2016.5,
+    "rating": 4.2,
+    "stock": "Out of stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-242",
+    "name": "Essential Practical Java Guide",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "A practical pick for study, work, and home.",
+    "price": 2154.0,
+    "rating": 4.9,
+    "stock": "Low stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-243",
+    "name": "Essential Desk Organizer",
+    "category": "Home",
+    "brand": "Forma Living",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 2290.0,
+    "rating": 4.1,
+    "stock": "In stock",
+    "tags": [
+      "home",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-244",
+    "name": "Resistance Band Set",
+    "category": "Fitness",
+    "brand": "PeakForm",
+    "description": "A versatile option that balances quality and value.",
+    "price": 2427.5,
+    "rating": 4.8,
+    "stock": "Out of stock",
+    "tags": [
+      "fitness",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-245",
+    "name": "Compact Everyday Backpack",
+    "category": "Fashion",
+    "brand": "ThreadTheory",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 2565.0,
+    "rating": 4.0,
+    "stock": "Low stock",
+    "tags": [
+      "fashion",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-246",
+    "name": "Compact RGB Gaming Mouse",
+    "category": "Gaming",
+    "brand": "ArcByte",
+    "description": "Designed for daily use with reliable performance.",
+    "price": 2701.0,
+    "rating": 4.7,
+    "stock": "In stock",
+    "tags": [
+      "gaming",
+      "new"
+    ]
+  },
+  {
+    "id": "CAT-247",
+    "name": "Premium Hardcover Notebook",
+    "category": "Stationery",
+    "brand": "WriteWell",
+    "description": "A practical pick for study, work, and home.",
+    "price": 2838.5,
+    "rating": 3.9,
+    "stock": "Out of stock",
+    "tags": [
+      "stationery",
+      "value"
+    ]
+  },
+  {
+    "id": "CAT-248",
+    "name": "Insulated Lunch Box",
+    "category": "Kitchen",
+    "brand": "KitchenKind",
+    "description": "Built with a clean design and thoughtful details.",
+    "price": 2976.0,
+    "rating": 4.6,
+    "stock": "Low stock",
+    "tags": [
+      "kitchen",
+      "recommended"
+    ]
+  },
+  {
+    "id": "CAT-249",
+    "name": "Premium Bluetooth Mouse",
+    "category": "Electronics",
+    "brand": "NovaTech",
+    "description": "A versatile option that balances quality and value.",
+    "price": 3112.0,
+    "rating": 3.8,
+    "stock": "In stock",
+    "tags": [
+      "electronics",
+      "popular"
+    ]
+  },
+  {
+    "id": "CAT-250",
+    "name": "Everyday Design Thinking Handbook",
+    "category": "Books",
+    "brand": "OpenLeaf",
+    "description": "Made to keep everyday tasks simple and organized.",
+    "price": 3249.5,
+    "rating": 4.5,
+    "stock": "Out of stock",
+    "tags": [
+      "books",
+      "new"
+    ]
+  }
+]
